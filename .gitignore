@@ -43,6 +43,7 @@ Pipfile.lock
 # myfile
 sql.py
 test.py
+.gitignore
 
 # data
 .data/eval.tf_record
