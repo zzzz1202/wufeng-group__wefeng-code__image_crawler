@@ -24,7 +24,7 @@ class PicCrawler:
         :return:
         """
 
-        pic_save_path = f"{os.getcwd()}/img/{self.theme}/"
+        pic_save_path = f"{os.getcwd()}/699pic/{self.theme}/"
 
         if not os.path.exists(pic_save_path):
             os.makedirs(pic_save_path)
