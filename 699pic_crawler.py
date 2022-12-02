@@ -14,7 +14,7 @@ class PicCrawler:
         self.pic_save_path = self.create_pic_save_path()
         self.pic_url_list = list()
 
-        # 伪装成为一个浏览器，人的操作，达到欺骗服务器的目的
+        # 模拟成为一个浏览器
         self.header = {
             'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/89.0.4389.90 Safari/537.36'
         }

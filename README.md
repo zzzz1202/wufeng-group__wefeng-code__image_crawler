@@ -6,5 +6,8 @@
 #### 环境搭建
 - pip install -i https://pypi.tuna.tsinghua.edu.cn/simple -r requirements.txt 
 
-#### 启动命令
-- python main.py
+#### 699pic_crawler启动命令
+- python 699pic_crawler.py
+
+#### fabiaoqing_crawler启动命令
+- python fabiaoqing_crawler.py
